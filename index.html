@@ -2,7 +2,7 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="version" content="v6">
+<meta name="version" content="v7">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>דין קילשטיין · שיעורי גיטרה</title>
 <meta name="description" content="שיעורי גיטרה פרטיים עם דין קילשטיין, ברעננה ובזום. לומדים לנגן את השירים שאתם אוהבים, ממתחילים ועד נגנים שרוצים להתקדם.">
@@ -142,6 +142,7 @@ footer a:hover{color:var(--cream)}
 .about-in>*{max-width:430px;margin-inline-start:auto;text-align:center}
 .about-in h2{margin-bottom:20px}
 .about-in p+p{margin-top:12px}
+.about-in h2+p{font-weight:700;font-size:20px;color:var(--brass)}
 @media (min-width:900px){
   .hero{min-height:88svh;display:grid;place-items:center}
   .hero-grid{grid-template-columns:1fr 1fr;gap:56px}
@@ -151,7 +152,7 @@ footer a:hover{color:var(--cream)}
 }
 @media (max-width:640px){
   .about-band{background-position:92% top;background-size:auto 540px;background-repeat:no-repeat;align-items:flex-end;min-height:640px}
-  .about-band::before{background:linear-gradient(to bottom,#1a1b1d00 40%,#1a1b1df2 62%)}
+  .about-band::before{background:linear-gradient(to bottom,#1a1b1d00 300px,#1a1b1df2 470px,#1a1b1d 535px)}
   .about-in{padding-top:400px}
   .about-in>*{margin-inline:auto}
   .reels{--t:250px}
@@ -202,7 +203,7 @@ footer a:hover{color:var(--cream)}
     <ol class="steps">
       <li><div><b data-i18n="s1t">שולחים לי הודעה</b><span data-i18n="s1d">מספרים מה מנגנים היום, אם בכלל, ולאן רוצים להגיע.</span></div></li>
       <li><div><b data-i18n="s2t">שיעור ראשון</b><span data-i18n="s2d">ברעננה או בזום. מכירים, מנגנים, ומבינים מאיפה מתחילים.</span></div></li>
-      <li><div><b data-i18n="s3t">תוכנית שלכם</b><span data-i18n="s3d">בנויה סביב המטרה שלכם, עם השירים שאתם אוהבים ואפליקציות שעוזרות להתאמן בבית.</span></div></li>
+      <li><div><b data-i18n="s3t">תוכנית שלכם</b><span data-i18n="s3d">בנויה סביב המטרה שלכם והשירים שאתם אוהבים.</span></div></li>
     </ol>
   </div>
 </section>
@@ -233,13 +234,15 @@ footer a:hover{color:var(--cream)}
 <section id="about" class="about-band">
   <div class="about-in">
     <h2 data-i18n="aboutTitle">נעים להכיר</h2>
-    <p>בגיל 13 קיבלתי גיטרה מתנה לבר מצווה, ומאז היא לא יצאה לי מהידיים. התאהבתי בגיטרות של מטאליקה וניגנתי אותן שוב ושוב עד שזה יצא.</p>
-    <p>למדתי שלוש שנים ברימון. היום אני מנגן בלהקה שלי, שלוש אלף קילו, בלהקה של טל פרידמן, ובמופעי מחווה.</p>
-    <p>אני מלמד כבר שש שנים ולימדתי מאות תלמידים. הרגע שאני הכי אוהב הוא כשתלמיד מצליח לנגן משהו שעבדנו עליו קשה. הוא מזכיר לי את עצמי בגיל 14, מנגן מטאליקה בחדר.</p>
+    <p>היי, אני דין.</p>
+    <p>בגיל 13 קיבלתי גיטרה לבר מצווה, ומשם הכול התגלגל. הייתי מקשיב למטאליקה ומנסה להבין מה הגיטרות עושות שם, עד שהצלחתי לנגן את זה בעצמי.</p>
+    <p>אחרי שלוש שנים ברימון, היום אני מנגן בלהקה שלי, שלוש אלף קילו, בלהקה של טל פרידמן ובמופעי מחווה. אז אני לא רק מלמד גיטרה, אני גם עולה איתה לבמה.</p>
+    <p>בשיעורים אני בונה לכל תלמיד תוכנית לפי מה שהוא רוצה לנגן, ומשתמש באפליקציות שפיתחתי לתלמידים שלי, כדי שיהיה כיף להתאמן גם בבית.</p>
+    <p>שש שנים ומאות תלמידים אחר כך, הרגע שאני הכי אוהב לא השתנה: תלמיד מצליח סוף סוף לנגן משהו שעבדנו עליו קשה, ואני נזכר בעצמי בגיל 14, מנגן מטאליקה בחדר.</p>
   </div>
 </section>
 
-<section id="faq">
+<section id="faq" hidden>
   <div class="wrap">
     <h2>שאלות שחוזרות</h2>
     <div class="faq">
