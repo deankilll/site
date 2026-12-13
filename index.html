@@ -2,7 +2,7 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="version" content="v5">
+<meta name="version" content="v6">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>דין קילשטיין · שיעורי גיטרה</title>
 <meta name="description" content="שיעורי גיטרה פרטיים עם דין קילשטיין, ברעננה ובזום. לומדים לנגן את השירים שאתם אוהבים, ממתחילים ועד נגנים שרוצים להתקדם.">
@@ -99,6 +99,24 @@ h2{font-family:var(--display);font-weight:700;font-size:clamp(44px,9vw,68px);lin
 .about{display:grid;grid-template-columns:1fr;gap:20px;max-width:620px;margin-inline:auto;text-align:center}
 .about p{color:var(--cream)}
 
+.modes-note{margin-top:22px;font-size:16px}
+.faq{max-width:620px;margin-inline:auto;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line);padding:16px 4px}
+.faq summary{cursor:pointer;font-weight:500;font-size:18px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brass);font-size:24px;line-height:1;flex:none}
+.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--muted);margin-top:8px}
+.pick{max-width:520px;margin:0 auto 26px}
+.pick .q{font-weight:500;margin:18px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips span{display:inline-block;border:1px solid #efece64d;border-radius:999px;padding:8px 16px;font-size:15px;cursor:pointer;transition:background .15s,color .15s}
+.chips input:checked+span{background:var(--cream);color:var(--wine-deep);border-color:var(--cream);font-weight:700}
+.chips input:focus-visible+span{outline:2px solid var(--brass);outline-offset:3px}
+.bubble-wrap{background:#0b141a;border-radius:10px;padding:14px;margin-top:24px}
+.bubble{background:#005c4b;color:#e9edef;border-radius:8px 0 8px 8px;padding:8px 12px;font-size:15.5px;margin-inline-start:auto;width:fit-content;max-width:92%;text-align:start}
+
 .final{background:var(--wine-deep);text-align:center}
 .final h2{margin-bottom:14px}
 .final .lead{margin-bottom:28px}
@@ -132,9 +150,9 @@ footer a:hover{color:var(--cream)}
   .reels-nav{display:flex}
 }
 @media (max-width:640px){
-  .about-band{background-position:92% 20%;align-items:flex-end;min-height:640px}
-  .about-band::before{background:linear-gradient(to bottom,#1a1b1d00 25%,#1a1b1df2 62%)}
-  .about-in{padding-top:260px}
+  .about-band{background-position:92% top;background-size:auto 540px;background-repeat:no-repeat;align-items:flex-end;min-height:640px}
+  .about-band::before{background:linear-gradient(to bottom,#1a1b1d00 40%,#1a1b1df2 62%)}
+  .about-in{padding-top:400px}
   .about-in>*{margin-inline:auto}
   .reels{--t:250px}
 }
@@ -156,8 +174,8 @@ footer a:hover{color:var(--cream)}
     <div class="hero-in">
       <h1 class="name"><span data-i18n="first">דין</span> <span data-i18n="last">קילשטיין</span></h1>
       <p class="sub" data-i18n="sub">לנגן את השירים שאתם אוהבים.</p>
-      <p class="where" data-i18n="where">שיעורי גיטרה פרטיים ברעננה ובזום</p>
-      <div><a class="cta" href="https://deankilll.github.io/links/" data-i18n="cta">שליחת הודעה בוואטסאפ</a></div>
+      <p class="where" data-i18n="where">שיעורי גיטרה פרטיים ברעננה ובזום, מגיל 10</p>
+      <div><a class="cta" href="#start" data-i18n="cta">לקבוע שיעור ראשון</a></div>
     </div>
   </div>
 </header>
@@ -182,9 +200,9 @@ footer a:hover{color:var(--cream)}
   <div class="wrap">
     <h2 data-i18n="howTitle">איך מתחילים</h2>
     <ol class="steps">
-      <li><div><b data-i18n="s1t">שולחים לי הודעה</b><span data-i18n="s1d">מספרים מה מנגנים היום, אם בכלל, ומה הייתם רוצים לנגן.</span></div></li>
-      <li><div><b data-i18n="s2t">שיעור ראשון</b><span data-i18n="s2d">אצלי ברעננה או בזום. מכירים, מנגנים, ומבינים מאיפה מתחילים.</span></div></li>
-      <li><div><b data-i18n="s3t">תוכנית שלכם</b><span data-i18n="s3d">השירים שאתם רוצים לנגן הם הדרך ללמוד את מה שצריך.</span></div></li>
+      <li><div><b data-i18n="s1t">שולחים לי הודעה</b><span data-i18n="s1d">מספרים מה מנגנים היום, אם בכלל, ולאן רוצים להגיע.</span></div></li>
+      <li><div><b data-i18n="s2t">שיעור ראשון</b><span data-i18n="s2d">ברעננה או בזום. מכירים, מנגנים, ומבינים מאיפה מתחילים.</span></div></li>
+      <li><div><b data-i18n="s3t">תוכנית שלכם</b><span data-i18n="s3d">בנויה סביב המטרה שלכם, עם השירים שאתם אוהבים ואפליקציות שעוזרות להתאמן בבית.</span></div></li>
     </ol>
   </div>
 </section>
@@ -193,9 +211,10 @@ footer a:hover{color:var(--cream)}
   <div class="wrap">
     <h2 data-i18n="whereTitle">איפה לומדים</h2>
     <div class="modes">
-      <div class="mode"><h3 data-i18n="m1t">ברעננה</h3><p data-i18n="m1d">שיעור פרונטלי, פנים מול פנים.</p></div>
+      <div class="mode"><h3 data-i18n="m1t">ברעננה</h3><p data-i18n="m1d">שיעור פנים מול פנים.</p></div>
       <div class="mode"><h3 data-i18n="m2t">בזום</h3><p data-i18n="m2d">מכל מקום, עם אותה תשומת לב.</p></div>
     </div>
+    <p class="lead modes-note">גיטרה קלאסית, אקוסטית וחשמלית. מגיל 10, בלי גיל מקסימום.</p>
   </div>
 </section>
 
@@ -214,15 +233,49 @@ footer a:hover{color:var(--cream)}
 <section id="about" class="about-band">
   <div class="about-in">
     <h2 data-i18n="aboutTitle">נעים להכיר</h2>
-    <p data-i18n="aboutP1">אני דין, גיטריסט ומורה לגיטרה. אני מלמד כבר שש שנים, ולימדתי מאות תלמידים, ממתחילים שמחזיקים גיטרה בפעם הראשונה ועד נגנים שרוצים לפרוץ את התקרה.</p>
+    <p>בגיל 13 קיבלתי גיטרה מתנה לבר מצווה, ומאז היא לא יצאה לי מהידיים. התאהבתי בגיטרות של מטאליקה וניגנתי אותן שוב ושוב עד שזה יצא.</p>
+    <p>למדתי שלוש שנים ברימון. היום אני מנגן בלהקה שלי, שלוש אלף קילו, בלהקה של טל פרידמן, ובמופעי מחווה.</p>
+    <p>אני מלמד כבר שש שנים ולימדתי מאות תלמידים. הרגע שאני הכי אוהב הוא כשתלמיד מצליח לנגן משהו שעבדנו עליו קשה. הוא מזכיר לי את עצמי בגיל 14, מנגן מטאליקה בחדר.</p>
   </div>
 </section>
 
-<section class="final">
+<section id="faq">
+  <div class="wrap">
+    <h2>שאלות שחוזרות</h2>
+    <div class="faq">
+      <details><summary>מאיזה גיל אפשר להתחיל?</summary><p>מגיל 10, ואין גיל מקסימום.</p></details>
+      <details><summary>צריך לדעת לנגן קצת לפני?</summary><p>לא. אני מלמד מאנשים שמחזיקים גיטרה בפעם הראשונה ועד נגנים שרוצים להתקדם.</p></details>
+      <details><summary>על איזו גיטרה לומדים?</summary><p>על כל סוג: קלאסית, אקוסטית וחשמלית.</p></details>
+      <details><summary>אפשר ללמוד בזום?</summary><p>כן. השיעור בזום בנוי כמו שיעור ברעננה, עם אותה תוכנית ואותן אפליקציות.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final" id="start">
   <div class="wrap">
     <h2 data-i18n="finalTitle">הגיטרה מחכה</h2>
-    <p class="lead" data-i18n="finalLead">שלחו הודעה ונקבע שיעור ראשון.</p>
-    <a class="cta" href="https://deankilll.github.io/links/" data-i18n="cta">שליחת הודעה בוואטסאפ</a>
+    <p class="lead" data-i18n="finalLead">ספרו לי לאן אתם רוצים להגיע, ונקבע שיעור ראשון.</p>
+    <form class="pick" onsubmit="return false">
+      <p class="q">איפה אתם עם הגיטרה?</p>
+      <div class="chips" data-group="level">
+        <label><input type="radio" name="level" value="עוד לא ניגנתי בכלל" checked><span>עוד לא ניגנתי</span></label>
+        <label><input type="radio" name="level" value="ניגנתי קצת"><span>ניגנתי קצת</span></label>
+        <label><input type="radio" name="level" value="יש לי כבר ניסיון"><span>מנגן כבר</span></label>
+      </div>
+      <p class="q">מה הייתם רוצים?</p>
+      <div class="chips" data-group="goal">
+        <label><input type="radio" name="goal" value="לנגן שירים שאני אוהב" checked><span>שירים שאני אוהב</span></label>
+        <label><input type="radio" name="goal" value="ללמוד גיטרה חשמלית"><span>גיטרה חשמלית</span></label>
+        <label><input type="radio" name="goal" value="שיעורים לילד או לילדה"><span>שיעור לילד/ה</span></label>
+      </div>
+      <p class="q">איפה?</p>
+      <div class="chips" data-group="place">
+        <label><input type="radio" name="place" value="ברעננה" checked><span>ברעננה</span></label>
+        <label><input type="radio" name="place" value="בזום"><span>בזום</span></label>
+      </div>
+      <div class="bubble-wrap" aria-live="polite"><p class="bubble" id="waText"></p></div>
+    </form>
+    <a class="cta" id="waBtn" href="https://wa.me/972502300300?text=%D7%94%D7%99%D7%99%20%D7%93%D7%99%D7%9F%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%A9%D7%99%D7%A2%D7%95%D7%A8%D7%99%20%D7%92%D7%99%D7%98%D7%A8%D7%94" data-i18n="cta2">שליחה בוואטסאפ</a>
   </div>
 </section>
 </main>
@@ -251,6 +304,17 @@ var I18N={
   document.documentElement.dir=t.dir||'ltr';
   document.querySelectorAll('[data-i18n]').forEach(function(el){var k=el.getAttribute('data-i18n');if(t[k])el.textContent=t[k]});
   document.querySelectorAll('[data-i18n-alt]').forEach(function(el){var k=el.getAttribute('data-i18n-alt');if(t[k])el.alt=t[k]});
+})();
+(function(){
+  var f=document.querySelector('.pick'),t=document.getElementById('waText'),b=document.getElementById('waBtn');
+  function v(n){return f.querySelector('input[name='+n+']:checked').value}
+  function up(){
+    var g=v('goal'),l=v('level'),msg;
+    if(g==='שיעורים לילד או לילדה'){msg='היי דין, מחפשים שיעורי גיטרה לילד או לילדה '+v('place')+'. אפשר לתאם שיעור ראשון?'}
+    else{msg='היי דין, '+l+' ואני רוצה '+g+' '+v('place')+'. אפשר לתאם שיעור ראשון?'}
+    t.textContent=msg;b.href='https://wa.me/972502300300?text='+encodeURIComponent(msg);
+  }
+  f.addEventListener('change',up);up();
 })();
 document.querySelectorAll('.reels-nav button').forEach(function(b){
   b.addEventListener('click',function(){
