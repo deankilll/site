@@ -2,7 +2,7 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="version" content="v10">
+<meta name="version" content="v11">
 <meta name="google-site-verification" content="Xl2jR4G3yaRgx4Kuw0_F1m3bJZ_BqHB4bUyxzwuHHrI" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>שיעורי גיטרה ברעננה ובזום · דין קילשטיין</title>
@@ -23,7 +23,7 @@
 <meta property="og:image:alt" content="דין קילשטיין מנגן בגיטרה על במה">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "LocalBusiness", "@id": "https://deankilll.github.io/site/#business", "name": "דין קילשטיין · שיעורי גיטרה", "alternateName": "Dean Kilstein Guitar Lessons", "description": "שיעורי גיטרה פרטיים ברעננה ובזום, מגיל 10, בגיטרה קלאסית, אקוסטית וחשמלית.", "url": "https://deankilll.github.io/site/", "image": "https://deankilll.github.io/site/img/dean-studio.jpg", "logo": "https://deankilll.github.io/site/img/apple-touch-icon.png", "telephone": "+972502300300", "address": {"@type": "PostalAddress", "addressLocality": "רעננה", "addressCountry": "IL"}, "areaServed": [{"@type": "City", "name": "רעננה"}, {"@type": "Country", "name": "ישראל"}], "knowsLanguage": "he", "founder": {"@type": "Person", "@id": "https://deankilll.github.io/site/#dean", "name": "דין קילשטיין", "alternateName": "Dean Kilstein", "jobTitle": "מורה לגיטרה וגיטריסט", "alumniOf": {"@type": "EducationalOrganization", "name": "בית הספר רימון"}, "sameAs": ["https://www.instagram.com/deankilll/", "https://www.tiktok.com/@deankilll"]}, "sameAs": ["https://www.instagram.com/deankilll/", "https://www.tiktok.com/@deankilll"]}
+{"@context": "https://schema.org", "@type": "LocalBusiness", "@id": "https://deankilll.github.io/site/#business", "name": "דין קילשטיין · שיעורי גיטרה", "alternateName": "Dean Kilstein Guitar Lessons", "description": "שיעורי גיטרה פרטיים ברעננה ובזום, מגיל 10, בגיטרה קלאסית, אקוסטית וחשמלית.", "url": "https://deankilll.github.io/site/", "image": "https://deankilll.github.io/site/img/dean-studio.jpg", "logo": "https://deankilll.github.io/site/img/apple-touch-icon.png", "telephone": "+972502300300", "address": {"@type": "PostalAddress", "addressLocality": "רעננה", "addressCountry": "IL"}, "areaServed": [{"@type": "City", "name": "רעננה"}, {"@type": "City", "name": "הרצליה"}, {"@type": "City", "name": "כפר סבא"}, {"@type": "City", "name": "הוד השרון"}, {"@type": "City", "name": "רמת השרון"}, {"@type": "Country", "name": "ישראל"}], "hasMap": "https://maps.google.com/?cid=5877057527769292322", "knowsLanguage": "he", "founder": {"@type": "Person", "@id": "https://deankilll.github.io/site/#dean", "name": "דין קילשטיין", "alternateName": "Dean Kilstein", "jobTitle": "מורה לגיטרה וגיטריסט", "alumniOf": {"@type": "EducationalOrganization", "name": "בית הספר רימון"}, "sameAs": ["https://www.instagram.com/deankilll/", "https://www.tiktok.com/@deankilll"]}, "sameAs": ["https://www.instagram.com/deankilll/", "https://www.tiktok.com/@deankilll"]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -91,11 +91,15 @@ h2{font-family:var(--display);font-weight:700;font-size:clamp(44px,9vw,68px);lin
 .mode+.mode{border-inline-start:1px solid var(--line)}
 .mode h3{font-family:var(--display);font-weight:700;font-size:42px;line-height:1;margin-bottom:8px}
 .mode p{color:var(--muted)}
+.mode .towns{font-size:15px;margin-top:6px}
 
 .quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 40px;max-width:820px;margin-inline:auto}
 .quote{border-inline-start:3px solid var(--brass);padding-inline-start:18px}
 .quote p{font-size:18px}
 .quote cite{display:block;margin-top:8px;color:var(--muted);font-style:normal;font-size:15px}
+.g-rev{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 22px;margin-top:40px;font-size:16px;color:var(--muted)}
+.g-rev span{color:var(--brass)}
+.g-rev a{color:var(--cream);text-decoration:underline;text-decoration-color:var(--brass);text-underline-offset:4px}
 
 .about{display:grid;grid-template-columns:1fr;gap:20px;max-width:620px;margin-inline:auto;text-align:center}
 .about p{color:var(--cream)}
@@ -214,22 +218,22 @@ footer a:hover{color:var(--cream)}
   <div class="wrap">
     <h2 data-i18n="whereTitle">איפה לומדים</h2>
     <div class="modes">
-      <div class="mode"><h3 data-i18n="m1t">ברעננה</h3><p data-i18n="m1d">שיעור פנים מול פנים.</p></div>
+      <div class="mode"><h3 data-i18n="m1t">ברעננה</h3><p data-i18n="m1d">שיעור פנים מול פנים.</p><p class="towns">לתלמידים מרעננה, הרצליה, כפר&nbsp;סבא, הוד&nbsp;השרון ורמת&nbsp;השרון.</p></div>
       <div class="mode"><h3 data-i18n="m2t">בזום</h3><p data-i18n="m2d">מכל מקום, עם אותה תשומת לב.</p></div>
     </div>
     <p class="lead modes-note">גיטרה קלאסית, אקוסטית וחשמלית. מגיל 10, בלי גיל מקסימום.</p>
   </div>
 </section>
 
-<section id="students" hidden>
+<section id="students">
   <div class="wrap">
     <h2 data-i18n="quotesTitle">תלמידים מספרים</h2>
+    <!-- כל ביקורת = figure אחד. להוספה: להעתיק figure ולהחליף טקסט ושם -->
     <div class="quotes">
-      <figure class="quote ph"><p>כאן תופיע ביקורת של תלמיד.</p><cite>שם התלמיד</cite></figure>
-      <figure class="quote ph"><p>כאן תופיע ביקורת של תלמיד.</p><cite>שם התלמיד</cite></figure>
-      <figure class="quote ph"><p>כאן תופיע ביקורת של תלמיד.</p><cite>שם התלמיד</cite></figure>
-      <figure class="quote ph"><p>כאן תופיע ביקורת של תלמיד.</p><cite>שם התלמיד</cite></figure>
+      <figure class="quote"><p>״המורה הכי משקיען, אכפתי, מצחיק ועוזר שיכול להיות. אני כבר 3 שנים לומד אצל דין… ואני מנגן בדיוק כמו שרציתי ואפילו יותר טוב.״</p><cite>תומר</cite></figure>
+      <figure class="quote"><p>״מקצוען סבלני ואכפתי, מתאים שיעורים לרמה ולקצב שלך… מרגישים את ההתקדמות משיעור לשיעור ורק מחכה לשיעור הבא.״</p><cite>אריאל</cite></figure>
     </div>
+    <p class="g-rev"><span>5.0 ★ בגוגל</span><a href="https://maps.google.com/?cid=5877057527769292322" target="_blank" rel="noopener">לכל הביקורות</a><a href="https://g.page/r/CSJeOfuugI9REBM/review" target="_blank" rel="noopener">לכתוב ביקורת</a></p>
   </div>
 </section>
 
