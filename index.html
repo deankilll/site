@@ -2,7 +2,7 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="version" content="v19">
+<meta name="version" content="v20">
 <meta name="google-site-verification" content="Xl2jR4G3yaRgx4Kuw0_F1m3bJZ_BqHB4bUyxzwuHHrI" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>שיעורי גיטרה ברעננה ובזום · דין קילשטיין</title>
@@ -108,6 +108,7 @@ h2{font-family:var(--display);font-weight:700;font-size:clamp(44px,9vw,68px);lin
 @media (min-width:641px) and (max-width:960px){.quote{flex-basis:calc((100% - 16px)/2)}}
 .q-nav{display:flex;justify-content:center;gap:12px;margin-top:18px}
 .q-nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--wine-soft);color:var(--cream);cursor:pointer;display:grid;place-items:center}
+.q-nav button[hidden]{display:none}
 .q-nav button:hover{border-color:var(--brass);color:var(--brass)}
 .q-nav button:disabled{opacity:.35;cursor:default;border-color:var(--line);color:var(--cream)}
 .g-rev{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 22px;margin-top:40px;font-size:16px;color:var(--muted)}
@@ -144,6 +145,25 @@ footer{background:var(--wine-deep);border-top:1px solid var(--line);padding-bloc
 .f-logo img{width:72px;height:72px;border-radius:50%}
 .f-logo b{display:block;font:700 40px/1 Karantina,Heebo,sans-serif}
 .f-logo small{display:block;color:var(--muted);font-size:15px;margin-top:4px}
+.skip{position:absolute;right:12px;top:-80px;z-index:60;background:var(--brass);color:var(--wine-deep);font-weight:700;padding:10px 18px;border-radius:4px;text-decoration:none}
+.skip:focus{top:12px}
+.a11y-btn{position:fixed;left:14px;bottom:14px;z-index:50;width:48px;height:48px;border-radius:50%;border:2px solid var(--wine-deep);background:var(--brass);color:var(--wine-deep);display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 10px #0006}
+.a11y-panel{position:fixed;left:14px;bottom:72px;z-index:50;width:min(290px,calc(100vw - 28px));background:var(--wine-soft);border:1px solid var(--brass);border-radius:10px;padding:16px;box-shadow:0 6px 24px #000a;color:var(--cream)}
+.a11y-panel[hidden]{display:none}
+.a11y-panel h2{font:700 20px/1.2 var(--body);text-align:right;margin:0 0 12px;letter-spacing:0}
+.a11y-panel .a-row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.a11y-panel button{font:500 15px var(--body);color:var(--cream);background:var(--wine);border:1px solid var(--line);border-radius:6px;padding:10px 8px;cursor:pointer;min-height:44px}
+.a11y-panel button[aria-pressed="true"]{background:var(--brass);color:var(--wine-deep);border-color:var(--brass);font-weight:700}
+.a11y-panel .a-foot{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:15px}
+.a11y-panel .a-foot a{color:var(--brass)}
+html.a11y-fs1 body{zoom:1.15}html.a11y-fs2 body{zoom:1.3}
+html.a11y-contrast{--wine:#000;--wine-deep:#000;--wine-soft:#111;--cream:#fff;--muted:#e6e6e6;--brass:#ffc27a;--line:#ffffff80}
+html.a11y-contrast img,html.a11y-contrast picture{filter:none}
+html.a11y-links a{text-decoration:underline!important;text-underline-offset:3px}
+html.a11y-links a:not(.cta){color:var(--brass)!important}
+html.a11y-still *,html.a11y-still *::before,html.a11y-still *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+html.a11y-font{--display:"Heebo",sans-serif}
+html.a11y-font h2,html.a11y-font .name,html.a11y-font .sub{letter-spacing:0}
 footer nav{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;margin-bottom:6px}
 footer a{text-decoration:none}
 footer a:hover{color:var(--cream)}
@@ -190,8 +210,10 @@ footer a:hover{color:var(--cream)}
 }
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "כמה זמן נמשך שיעור?", "acceptedAnswer": {"@type": "Answer", "text": "45 דקות, פעם בשבוע."}}, {"@type": "Question", "name": "מה קורה בשיעור הראשון?", "acceptedAnswer": {"@type": "Answer", "text": "נכיר בקצרה, אסביר כמה דברים על הגיטרה, ומיד נתחיל לנגן. תצאו מהשיעור עם כלים ומשימות להתאמן בבית."}}, {"@type": "Question", "name": "תוך כמה זמן אנגן שיר ראשון?", "acceptedAnswer": {"@type": "Answer", "text": "כבר מהשיעור הראשון."}}, {"@type": "Question", "name": "אפשר ללמוד שירים שאני בוחר?", "acceptedAnswer": {"@type": "Answer", "text": "בטח, זה אפילו מומלץ."}}, {"@type": "Question", "name": "אין לי גיטרה. אפשר להתחיל בלי?", "acceptedAnswer": {"@type": "Answer", "text": "לשיעור הראשון אין צורך. מהשיעור השני כדאי שתהיה לכם גיטרה בבית, כדי להרגיש התקדמות."}}, {"@type": "Question", "name": "איזו גיטרה כדאי לקנות?", "acceptedAnswer": {"@type": "Answer", "text": "בדרך כלל מומלץ להתחיל בגיטרה קלאסית. אם התקציב לא בעיה, התחילו עם הגיטרה שאתם הכי מתחברים אליה."}}, {"@type": "Question", "name": "כמה צריך להתאמן בבית?", "acceptedAnswer": {"@type": "Answer", "text": "10 עד 15 דקות ביום."}}, {"@type": "Question", "name": "איך אני מקבל את המשימות לבית?", "acceptedAnswer": {"@type": "Answer", "text": "בסוף כל שיעור אני מסכם את מה שעשינו ושולח לכם סיכום עם מסמכים מדויקים, בדיוק על מה לעבוד בבית."}}, {"@type": "Question", "name": "צריך לדעת לקרוא תווים?", "acceptedAnswer": {"@type": "Answer", "text": "לא חובה. רוב החומר באינטרנט כתוב בטאבים ובאקורדים, אז אם החלום שלכם הוא לא לנגן בהפקות, אין בזה צורך אמיתי. אם זה מעניין אתכם, נלמד גם תווים."}}, {"@type": "Question", "name": "לא מאוחר מדי להתחיל בגיל מבוגר?", "acceptedAnswer": {"@type": "Answer", "text": "אף פעם לא מאוחר."}}, {"@type": "Question", "name": "ההורה צריך להיות בשיעור של הילד?", "acceptedAnswer": {"@type": "Answer", "text": "לא חייב. אם ההורה רוצה, הוא מוזמן."}}, {"@type": "Question", "name": "שיעורים בזום מרגישים לי מוזר. זה עובד בכלל?", "acceptedAnswer": {"@type": "Answer", "text": "כן, לגמרי! כל מה שצריך זה טלפון או מחשב עם זום, אינטרנט טוב, חדר שקט וגיטרה."}}, {"@type": "Question", "name": "מה קורה אם צריך לבטל או להזיז שיעור?", "acceptedAnswer": {"@type": "Answer", "text": "צריך להודיע 24 שעות מראש. במקרה של מחלה או מצב חריג אחר, כמובן שנתחשב."}}]}</script>
+<script>try{var a=JSON.parse(localStorage.getItem("a11y")||"{}");var c=document.documentElement.classList;if(a.fs)c.add("a11y-fs"+a.fs);["contrast","links","still","font"].forEach(function(k){if(a[k])c.add("a11y-"+k)})}catch(e){}</script>
 </head>
 <body>
+<a class="skip" href="#main">דילוג לתוכן</a>
 
 <header class="hero">
   <div class="wrap hero-grid">
@@ -205,7 +227,7 @@ footer a:hover{color:var(--cream)}
   </div>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
 <section id="sound">
   <div class="wrap">
     <h2>ככה זה נשמע</h2>
@@ -252,14 +274,17 @@ footer a:hover{color:var(--cream)}
       <figure class="quote"><div class="stars" aria-label="5 כוכבים">★★★★★</div><p>״המורה הכי טוב שיש, שלוש שנים הכי חוויתיות שהיו לי, למדתי עם דין מאפס הכל, מללמוד להחזיק את הגיטרה ועד לאיך להוציא שירים לגמרי מהשמיעה שלי. דין היה לא רק מורה אלא גם ממש חבר בשבילי. יכולתי לדבר איתו על הכל ואני לגמרי חושב שכל תלמיד שיהיה לו יזכה. אין עליך אח שלי יגואטס!❤️💪🏻״</p><cite><b>סטולין</b> · ביקורת בגוגל</cite></figure>
       <figure class="quote"><div class="stars" aria-label="5 כוכבים">★★★★★</div><p>״דין אחד האנשים המדהימים וגיטרה ובכלל, מקצוען סבלני ואכפתי מתאים שיעורים לרמה ולקצב שלך. שיעורים באווירה טובה תמיד, מרגישים את ההתקדמות משיעור לשיעור ורק מחכה לשיעור הבא. ממליץ בחום!🎸❤️‍🔥״</p><cite><b>אריאל</b> · ביקורת בגוגל</cite></figure>
       <figure class="quote"><div class="stars" aria-label="5 כוכבים">★★★★★</div><p>״תותח על, מעבר לכמה שכיף איתו בשיעורים שיפר אותי מאוד בנגינה על גיטרה חשמלית״</p><cite><b>רועי</b> · ביקורת בגוגל</cite></figure>
+      <figure class="quote"><div class="stars" aria-label="5 כוכבים">★★★★★</div><p>״גבר על, מורה מעולה, גמיש, מתחשב, נחמד וגורם לך להרגיש בנוח. תמיד אפשר לדבר עם דין על הכל, גם מעבר למוזיקה. ממליץ בחום״</p><cite><b>אדם</b> · ביקורת בגוגל</cite></figure>
       <figure class="quote"><div class="stars" aria-label="5 כוכבים">★★★★★</div><p>״מורה מאוד קשוב, לימד אותי מ-0 ועכשיו אני מנגן בלהקה. עזר לי להתקדם מאוד ואני מאוד ממליץ.״</p><cite><b>עומר</b> · ביקורת בגוגל</cite></figure>
       <figure class="quote"><div class="stars" aria-label="5 כוכבים">★★★★★</div><p>״מורה ברמה גבוהה, יחס אישי, עבודה מאוד כיפית איתו״</p><cite><b>הראל ב.</b> · ביקורת בגוגל</cite></figure>
+      <figure class="quote"><div class="stars" aria-label="5 כוכבים">★★★★★</div><p>״דין מורה מוכשר, מקצועי וסבלני, ממליץ בחום רב!״</p><cite><b>איתמר</b> · ביקורת בגוגל</cite></figure>
       <figure class="quote"><div class="stars" aria-label="5 כוכבים">★★★★★</div><p>״מורה מעולה שנותן חווית לימוד כיפית וקלילה״</p><cite><b>גיא</b> · ביקורת בגוגל</cite></figure>
+      <figure class="quote"><div class="stars" aria-label="5 כוכבים">★★★★★</div><p>״מורה לגיטרה מטורף, השתפרתי בנגינה ובהבנה את צוואר הגיטרה בזכותו, נהניתי מכל שיעור והרגשתי שאני לומד כל שיעור. מומלץ בחום״</p><cite><b>אורן</b> · ביקורת בגוגל</cite></figure>
       <figure class="quote"><div class="stars" aria-label="5 כוכבים">★★★★★</div><p>״גיטריסט ומורה מדהים🔥🔥״</p><cite><b>אמיתי</b> · ביקורת בגוגל</cite></figure>
       <figure class="quote"><div class="stars" aria-label="5 כוכבים">★★★★★</div><p>״המורה הכי טוב בעולם, בזכותו אני יודע את כל הבסיס והדברים החשובים. אין עליו!!!!״</p><cite><b>נועם</b> · ביקורת בגוגל</cite></figure>
       <figure class="quote"><div class="stars" aria-label="5 כוכבים">★★★★★</div><p>״מורה הכי טוב והכי מקצועי שיש, ממליץ לכולם!!!״</p><cite><b>הראל</b> · ביקורת בגוגל</cite></figure>
     </div>
-    <div class="q-nav"><button type="button" data-dir="1" aria-label="הביקורת הקודמת"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" data-dir="-1" aria-label="הביקורת הבאה"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+    <div class="q-nav"><button type="button" data-dir="1" aria-label="הביקורת הקודמת"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" id="qPause" aria-pressed="false" aria-label="עצירת המעבר האוטומטי" hidden><svg class="ic-pause" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><svg class="ic-play" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="display:none"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></button><button type="button" data-dir="-1" aria-label="הביקורת הבאה"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
     <p class="g-rev"><span>5.0 ★ בגוגל</span><a href="https://maps.google.com/?cid=5877057527769292322" target="_blank" rel="noopener">לכל הביקורות</a><a href="https://g.page/r/CSJeOfuugI9REBM/review" target="_blank" rel="noopener">לכתוב ביקורת</a></p>
   </div>
 </section>
@@ -332,6 +357,7 @@ footer a:hover{color:var(--cream)}
       <a href="tel:0502300300" dir="ltr">050-2300300</a>
       <a href="https://www.instagram.com/deankilll/">Instagram</a>
       <a href="https://www.tiktok.com/@deankilll">TikTok</a>
+      <a href="accessibility.html">הצהרת נגישות</a>
     </nav>
     <span>© 2026 <span>דין קילשטיין</span></span>
   </div>
@@ -351,7 +377,7 @@ footer a:hover{color:var(--cream)}
 })();
 (function(){
   var q=document.querySelector('.quotes');if(!q)return;
-  var bs=document.querySelectorAll('.q-nav button');
+  var bs=document.querySelectorAll('.q-nav button[data-dir]');
   function upd(){var max=q.scrollWidth-q.clientWidth,x=Math.abs(q.scrollLeft);bs[0].disabled=x<4;bs[1].disabled=x>max-4;}
   bs.forEach(function(b){b.addEventListener('click',function(){
     var c=q.querySelector('.quote');var step=c.offsetWidth+16;var d=+b.getAttribute('data-dir');
@@ -360,8 +386,12 @@ footer a:hover{color:var(--cream)}
   });});
   q.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
   if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
-    var hold=false,vis=true,t;
-    function tick(){if(hold||!vis||document.hidden)return;
+    var hold=false,vis=true,t,paused=false,pb=document.getElementById('qPause');
+    pb.hidden=false;
+    function setP(v){paused=v;pb.setAttribute('aria-pressed',v);pb.setAttribute('aria-label',v?'הפעלת המעבר האוטומטי':'עצירת המעבר האוטומטי');pb.querySelector('.ic-pause').style.display=v?'none':'';pb.querySelector('.ic-play').style.display=v?'':'none';}
+    pb.addEventListener('click',function(){setP(!paused);});
+    window.qSetPaused=setP;if(document.documentElement.classList.contains('a11y-still'))setP(true);
+    function tick(){if(paused||hold||!vis||document.hidden)return;
       if(bs[1].disabled){q.scrollTo({left:0,behavior:'smooth'});}else{bs[1].click();}}
     function restart(){clearInterval(t);t=setInterval(tick,5000);}
     function on(){hold=true;}function off(){hold=false;restart();}
@@ -381,6 +411,41 @@ document.querySelectorAll('.reels-nav button').forEach(function(b){
     r.scrollBy({left:(rtl?d:-d)*294,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
   });
 });
+</script>
+<button type="button" class="a11y-btn" id="a11yBtn" aria-expanded="false" aria-controls="a11yPanel" aria-label="תפריט נגישות"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4" r="2" fill="currentColor"/><path d="M5 8.5l7 1.5 7-1.5M12 10v4.5M12 14.5l-3.5 6M12 14.5l3.5 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="a11y-panel" id="a11yPanel" role="dialog" aria-labelledby="a11yTitle" hidden>
+  <h2 id="a11yTitle">נגישות</h2>
+  <div class="a-row">
+    <button type="button" data-a="fs+">הגדלת טקסט</button>
+    <button type="button" data-a="fs-">הקטנת טקסט</button>
+    <button type="button" data-k="contrast" aria-pressed="false">ניגודיות גבוהה</button>
+    <button type="button" data-k="links" aria-pressed="false">הדגשת קישורים</button>
+    <button type="button" data-k="still" aria-pressed="false">עצירת תנועה</button>
+    <button type="button" data-k="font" aria-pressed="false">גופן קריא</button>
+  </div>
+  <div class="a-foot"><button type="button" data-a="reset">איפוס</button><a href="accessibility.html">הצהרת נגישות</a></div>
+</div>
+<script>
+(function(){
+  var h=document.documentElement,btn=document.getElementById('a11yBtn'),pn=document.getElementById('a11yPanel'),st;
+  try{st=JSON.parse(localStorage.getItem('a11y')||'{}')}catch(e){st={}}
+  function save(){try{localStorage.setItem('a11y',JSON.stringify(st))}catch(e){}}
+  function apply(){h.classList.remove('a11y-fs1','a11y-fs2');if(st.fs)h.classList.add('a11y-fs'+st.fs);
+    ['contrast','links','still','font'].forEach(function(k){h.classList.toggle('a11y-'+k,!!st[k]);var b=pn.querySelector('[data-k="'+k+'"]');b.setAttribute('aria-pressed',!!st[k]);});
+    if(window.qSetPaused&&st.still)window.qSetPaused(true);}
+  function open(v){pn.hidden=!v;btn.setAttribute('aria-expanded',v);if(v)pn.querySelector('button').focus();}
+  btn.addEventListener('click',function(){open(pn.hidden);});
+  pn.addEventListener('keydown',function(e){if(e.key==='Escape'){open(false);btn.focus();}});
+  document.addEventListener('click',function(e){if(!pn.hidden&&!pn.contains(e.target)&&!btn.contains(e.target))open(false);});
+  pn.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+    var k=b.getAttribute('data-k'),a=b.getAttribute('data-a');
+    if(k)st[k]=!st[k];
+    if(a==='fs+')st.fs=Math.min((st.fs||0)+1,2);
+    if(a==='fs-')st.fs=Math.max((st.fs||0)-1,0);
+    if(a==='reset'){st={};if(window.qSetPaused)window.qSetPaused(false);}
+    save();apply();});
+  apply();
+})();
 </script>
 </body>
 </html>
