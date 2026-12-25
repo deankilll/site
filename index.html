@@ -2,7 +2,7 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="version" content="v22">
+<meta name="version" content="v23">
 <meta name="google-site-verification" content="Xl2jR4G3yaRgx4Kuw0_F1m3bJZ_BqHB4bUyxzwuHHrI" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>שיעורי גיטרה ברעננה ובזום · דין קילשטיין</title>
@@ -27,7 +27,7 @@
 <meta property="og:image:alt" content="דין קילשטיין מנגן בגיטרה על במה">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "LocalBusiness", "@id": "https://deankilll.github.io/site/#business", "name": "דין קילשטיין · שיעורי גיטרה", "alternateName": "Dean Kilstein Guitar Lessons", "description": "שיעורי גיטרה פרטיים ברעננה ובזום, מגיל 10, בגיטרה קלאסית, אקוסטית וחשמלית.", "url": "https://deankilll.github.io/site/", "image": "https://deankilll.github.io/site/img/dean-studio.jpg", "logo": "https://deankilll.github.io/site/img/apple-touch-icon.png", "telephone": "+972502300300", "address": {"@type": "PostalAddress", "addressLocality": "רעננה", "addressCountry": "IL"}, "areaServed": [{"@type": "City", "name": "רעננה"}, {"@type": "City", "name": "הרצליה"}, {"@type": "City", "name": "כפר סבא"}, {"@type": "City", "name": "הוד השרון"}, {"@type": "City", "name": "רמת השרון"}, {"@type": "Country", "name": "ישראל"}], "hasMap": "https://maps.google.com/?cid=5877057527769292322", "knowsLanguage": "he", "founder": {"@type": "Person", "@id": "https://deankilll.github.io/site/#dean", "name": "דין קילשטיין", "alternateName": "Dean Kilstein", "jobTitle": "מורה לגיטרה וגיטריסט", "alumniOf": {"@type": "EducationalOrganization", "name": "בית הספר רימון"}, "sameAs": ["https://www.instagram.com/deankilll/", "https://www.tiktok.com/@deankilll"]}, "sameAs": ["https://www.instagram.com/deankilll/", "https://www.tiktok.com/@deankilll"]}
+{"@context": "https://schema.org", "@type": "LocalBusiness", "@id": "https://deankilll.github.io/site/#business", "name": "דין קילשטיין · שיעורי גיטרה", "alternateName": "Dean Kilstein Guitar Lessons", "description": "שיעורי גיטרה פרטיים ברעננה ובזום, מגיל 10, בגיטרה קלאסית, אקוסטית וחשמלית.", "url": "https://deankilll.github.io/site/", "image": "https://deankilll.github.io/site/img/dean-studio.jpg", "logo": "https://deankilll.github.io/site/img/apple-touch-icon.png", "telephone": "+972502300300", "address": {"@type": "PostalAddress", "addressLocality": "רעננה", "addressCountry": "IL"}, "areaServed": [{"@type": "City", "name": "רעננה"}, {"@type": "City", "name": "הרצליה"}, {"@type": "City", "name": "כפר סבא"}, {"@type": "City", "name": "הוד השרון"}, {"@type": "City", "name": "רמת השרון"}, {"@type": "Country", "name": "ישראל"}], "hasMap": "https://maps.google.com/?cid=5877057527769292322", "knowsLanguage": ["he", "en"], "founder": {"@type": "Person", "@id": "https://deankilll.github.io/site/#dean", "name": "דין קילשטיין", "alternateName": "Dean Kilstein", "jobTitle": "מורה לגיטרה וגיטריסט", "alumniOf": {"@type": "EducationalOrganization", "name": "בית הספר רימון"}, "sameAs": ["https://www.instagram.com/deankilll/", "https://www.tiktok.com/@deankilll"]}, "sameAs": ["https://www.instagram.com/deankilll/", "https://www.tiktok.com/@deankilll"]}
 </script>
 <link rel="preload" href="fonts/karantina-700-hebrew.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/heebo-hebrew.woff2" as="font" type="font/woff2" crossorigin>
@@ -71,7 +71,8 @@ h2{font-family:var(--display);font-weight:700;font-size:clamp(44px,9vw,68px);lin
 .name{font-family:var(--display);font-weight:700;font-size:clamp(92px,26vw,190px);line-height:.78;letter-spacing:1px;position:relative}
 .name span{display:block}
 .sub{font-family:var(--display);font-weight:400;font-size:clamp(34px,8vw,52px);line-height:1;color:var(--brass);margin-top:18px}
-.where{color:var(--muted);margin:10px 0 28px}
+.name .where{font:400 17px/1.7 var(--body);letter-spacing:0;color:var(--muted);margin-top:16px}
+.hero .sub{margin:8px 0 26px}
 .hero-in>*{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
 .hero-in>*:nth-child(2){animation-delay:.12s}
 .hero-in>*:nth-child(3){animation-delay:.24s}
@@ -227,9 +228,8 @@ footer a:hover{color:var(--cream)}
   <div class="wrap hero-grid">
     <picture><source srcset="img/dean-studio.webp" type="image/webp"><img class="studio" src="img/dean-studio.jpg" width="1000" height="1250" fetchpriority="high" alt="דין קילשטיין בחדר עם הגיטרות"></picture>
     <div class="hero-in">
-      <h1 class="name"><span>דין</span> <span>קילשטיין</span></h1>
+      <h1 class="name"><span>דין</span> <span>קילשטיין</span> <span class="where">שיעורי גיטרה פרטיים ברעננה ובזום, מגיל 10</span></h1>
       <p class="sub">לנגן את השירים שאתם אוהבים.</p>
-      <p class="where">שיעורי גיטרה פרטיים ברעננה ובזום, מגיל 10</p>
       <div><a class="cta" href="#start">לקבוע שיעור ראשון</a></div>
     </div>
   </div>
@@ -247,7 +247,7 @@ footer a:hover{color:var(--cream)}
       <div class="reel"><iframe data-src="https://www.instagram.com/reel/DScDUZnDT4g/embed/" title="סרטון 5 מתוך 5 באינסטגרם" allowtransparency="true" scrolling="no"></iframe></div>
     </div>
     <div class="reels-nav"><button type="button" data-dir="1" aria-label="הסרטון הקודם"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" data-dir="-1" aria-label="הסרטון הבא"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
-    <p class="reels-note"><span>עוד שיעורים קצרים באינסטגרם ובטיקטוק:</span> <a href="https://www.instagram.com/deankilll/" dir="ltr">@deankilll</a></p>
+    <p class="reels-note">עוד שיעורים קצרים <a href="https://www.instagram.com/deankilll/">באינסטגרם</a> <a href="https://www.tiktok.com/@deankilll">ובטיקטוק</a></p>
   </div>
 </section>
 
@@ -336,9 +336,9 @@ footer a:hover{color:var(--cream)}
     <form class="pick" onsubmit="return false">
       <p class="q">איפה אתם עם הגיטרה?</p>
       <div class="chips" data-group="level">
-        <label><input type="radio" name="level" value="עוד לא ניגנתי בכלל" checked><span>עוד לא ניגנתי</span></label>
-        <label><input type="radio" name="level" value="ניגנתי קצת"><span>ניגנתי קצת</span></label>
-        <label><input type="radio" name="level" value="יש לי כבר ניסיון"><span>מנגן כבר</span></label>
+        <label><input type="radio" name="level" value="עוד לא ניגנתי בכלל" data-kid="בלי ניסיון קודם" checked><span>עוד לא ניגנתי</span></label>
+        <label><input type="radio" name="level" value="ניגנתי קצת" data-kid="עם קצת ניסיון"><span>ניגנתי קצת</span></label>
+        <label><input type="radio" name="level" value="יש לי כבר ניסיון" data-kid="עם ניסיון"><span>יש לי ניסיון</span></label>
       </div>
       <p class="q">מה הייתם רוצים?</p>
       <div class="chips" data-group="goal">
@@ -378,7 +378,7 @@ footer a:hover{color:var(--cream)}
   function v(n){return f.querySelector('input[name='+n+']:checked').value}
   function up(){
     var g=v('goal'),l=v('level'),msg;
-    if(g==='שיעורים לילד או לילדה'){msg='היי דין, מחפשים שיעורי גיטרה לילד או לילדה '+v('place')+'. אפשר לתאם שיעור ראשון?'}
+    if(g==='שיעורים לילד או לילדה'){msg='היי דין, מחפשים שיעורי גיטרה לילד או לילדה '+v('place')+', '+f.querySelector('input[name=level]:checked').dataset.kid+'. אפשר לתאם שיעור ראשון?'}
     else{msg='היי דין, '+l+' ואני רוצה '+g+' '+v('place')+'. אפשר לתאם שיעור ראשון?'}
     t.textContent=msg;b.href='https://wa.me/972502300300?text='+encodeURIComponent(msg);
   }
